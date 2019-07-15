@@ -1,1 +1,2 @@
-Welcome to the elasticsearch-book wiki!
+欢迎使用
+elasticsearch-book
